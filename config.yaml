@@ -1,0 +1,6 @@
+train: C:/Users/Mohamed/result/Train/images/train
+val: C:/Users/Mohamed/result/Train/images/val
+test: C:/Users/Mohamed/result/Test/images
+
+nc: 6
+names: ["5Egp", "10Egp", "20Egp", "50Egp", "100Egp", "200Egp"]
